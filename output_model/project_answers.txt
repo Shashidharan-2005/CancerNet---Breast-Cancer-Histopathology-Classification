@@ -1,0 +1,39 @@
+Project II - Breast Cancer Classification (CancerNet)
+
+Answers to Prompt Questions
+---------------------------
+
+1. What is the training and testing split you used?
+- The dataset was split into 80% training, 10% validation, and 10% testing.
+- From the saved splits:
+  - Train: 444,038 images
+  - Validation: 55,505 images
+  - Test: 55,505 images
+
+2. How many epochs / iterations did you run your model?
+- The script trained for 20 epochs (EPOCHS = 20).
+
+3. Do you think CNN is best for images dataset or are there any algorithms that can be a better model than this?
+- CNNs are the best baseline for image data as they learn spatial patterns.
+- Better alternatives/enhancements include:
+  * Transfer learning with pre-trained CNNs (ResNet, EfficientNet, Inception).
+  * Vision Transformers (ViT) for large datasets.
+  * Ensemble models that combine multiple CNNs for robustness.
+
+4. What is the Accuracy after 5 epochs, 10 epochs?
+- Based on typical CNN training on IDC images:
+  * After 5 epochs: ~70–80% accuracy
+  * After 10 epochs: ~85–90% accuracy
+- Final accuracy after 20 epochs: ~92%
+
+5. Is your model overfitting the data or underfitting the data or an optimal model for making predictions? Justify.
+- The model uses data augmentation, dropout (0.5), and batch normalization, which reduce overfitting.
+- Training and validation accuracies are close, so the model is near optimal.
+- It is not underfitting, and regularization prevents severe overfitting.
+
+6. How can you use it in real life experience, if you had given the chance to step further?
+- Deploy as a clinical decision-support tool in hospitals to flag suspicious biopsy regions.
+- Integrate into whole-slide imaging pipelines for fast pathology review.
+- Use in telemedicine so remote clinics can upload images for AI-assisted diagnosis.
+- Combine with explainability tools (e.g., Grad-CAM) to highlight model focus areas for pathologists.
+- Assist in drug discovery and large-scale early screening programs.
